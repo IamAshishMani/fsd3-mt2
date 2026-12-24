@@ -3,6 +3,9 @@
 A campus event registration project built with React, Vite, Express, Mongoose and MongoDB.
 
 The dashboard shows event and registration totals, upcoming events and open seats. You can add, search and delete events, register students, and filter the student list by event. MongoDB stores all records in `CampusEventDB`.
+## Live Demo
+
+Click this link: https://fsd3-mt2-3yol.onrender.com/
 
 ## Run locally
 
